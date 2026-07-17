@@ -30,7 +30,7 @@ dependencies = [
     "saliency",
     "scipy",
     "timm",
-    "torch==2.9.0",
+    "torch==2.13.0",
     "torchaudio",
     "torchvision",
     "tqdm",
